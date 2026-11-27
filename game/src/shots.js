@@ -6,7 +6,7 @@ import { MISSIONS } from './config.js';
 export const SHOTS = {
   skytree: { mission: 'tour', ring: 0, view: 'chase', x: 7080, z: -60, y: 232, heading: 0.22, pitch: 0.02, bank: -0.18, speed: 62, throttle: 0.72, orbit: 0.42, distance: 19, message: 'RING 1/8 AHEAD · SKYTREE' },
   fuji: { mission: 'tour', ring: 3, view: 'cockpit', x: 5000, z: -250, y: 700, heading: 0.28, pitch: 0.02, bank: 0.08, speed: 70, throttle: 0.7, message: 'FUJI SOUTH AHEAD · KEEP 620 m' },
-  kyoto: { mission: 'tour', ring: 6, view: 'chase', x: -3300, z: -1545, y: 175, heading: 0.0, pitch: -0.1, bank: 0.1, speed: 62, throttle: 0.55, orbit: 0.12, distance: 30, height: 0.6, message: 'RING 7/8 · KYOTO GATE' },
+  kyoto: { mission: 'tour', ring: 6, view: 'chase', x: -3080, z: -1600, y: 190, heading: 0.02, pitch: -0.1, bank: 0.1, speed: 62, throttle: 0.55, orbit: 0.0, distance: 30, height: 0.5, message: null },
   osaka: { mission: 'tour', ring: 8, view: 'chase', x: -3700, z: 1450, y: 118, heading: 0.0, pitch: -0.03, bank: 0.0, speed: 38, throttle: 0.32, flaps: 1, orbit: -0.55, distance: 22, height: 0.18, message: 'FINAL · RUNWAY 27 · 2.2 km · ON GLIDE PATH' },
 };
 
